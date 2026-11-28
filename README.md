@@ -1,4 +1,4 @@
-# 🌾 PaddyGuard AI — Early Rice Crop Disease Detection (End-to-End Computer Vision)
+# 🌾 PaddyGuard AI — Early Rice Crop Disease Detection (Multi-Domain Computer Vision)
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.x-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/)
@@ -8,7 +8,7 @@
 [![Open In Colab (GitHub Mirror)](https://img.shields.io/badge/Colab-GitHub%20Mirror-F9AB00?logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/Tedyhermawanto21/Paddy-Guard/blob/main/notebooks/PaddyGuard_AI_v2_MultiDomain_320px.ipynb)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-An end-to-end **Multi-Domain Computer Vision (`320×320`)** system for early detection of **10 rice crop conditions** (9 major diseases/pests + healthy), built with **Explainable AI (Grad-CAM)**, **Post-Hoc Probability Calibration (Temperature Scaling)**, a **Dual OOD Uncertainty Guard**, **ONNX Edge Optimization (FP32 & INT8)**, and an **interactive Gradio diagnostic assistant**.
+A **Multi-Domain Computer Vision (`320×320`)** system for early detection of **10 rice crop conditions** (9 major diseases/pests + healthy), built with **Explainable AI (Grad-CAM)**, **Post-Hoc Probability Calibration (Temperature Scaling)**, a **Dual OOD Uncertainty Guard**, **ONNX Edge Optimization (FP32 & INT8)**, and an **interactive Gradio diagnostic assistant**.
 
 ---
 
