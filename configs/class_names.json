@@ -1,0 +1,38 @@
+{
+  "project": "PaddyGuard AI v2",
+  "version": "2.0.0",
+  "img_size": 320,
+  "calibration_temperature": 0.753,
+  "confidence_threshold": 0.7,
+  "entropy_threshold": 0.45,
+  "primary_backbone": "convnext_small.fb_in22k_ft_in1k_384",
+  "edge_backbone": "mobilenetv3_large_100",
+  "class_names": [
+    "bacterial_leaf_blight",
+    "bacterial_leaf_streak",
+    "bacterial_panicle_blight",
+    "blast",
+    "brown_spot",
+    "dead_heart",
+    "downy_mildew",
+    "hispa",
+    "normal",
+    "tungro"
+  ],
+  "verified_v2_metrics": {
+    "total_images": 18253,
+    "domains": {
+      "paddy_doctor_canopy": 10407,
+      "agml_india_closeup": 5932,
+      "agml_field_closeup": 1914
+    },
+    "convnext_small_v2_test_acc": 0.9702,
+    "convnext_small_v2_test_macro_f1": 0.9586,
+    "convnext_small_v2_tta_acc": 0.9689,
+    "convnext_small_v2_tta_macro_f1": 0.9578,
+    "test_ece_before_calibration": 0.0392,
+    "test_ece_after_calibration": 0.0072,
+    "mobilenetv3_v2_test_acc": 0.9623,
+    "mobilenetv3_v2_test_macro_f1": 0.9474
+  }
+}

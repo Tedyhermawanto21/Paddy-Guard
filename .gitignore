@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+models/*.pt
+models/*.pth
+models/*.onnx
+*.zip
+.DS_Store
+Thumbs.db
