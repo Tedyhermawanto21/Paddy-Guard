@@ -4,7 +4,8 @@
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.x-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/)
 [![ONNX Runtime](https://img.shields.io/badge/ONNX%20Runtime-FP32%20%26%20INT8-005CED)](https://onnxruntime.ai/)
 [![Gradio](https://img.shields.io/badge/Demo-Gradio-FF7C00)](https://www.gradio.app/)
-[![Open In Colab v2](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Tedyhermawanto21/Paddy-Guard/blob/main/notebooks/PaddyGuard_AI_v2_MultiDomain_320px.ipynb)
+[![Open In Colab (Drive)](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/18yqQnZArqRLigp9Ch48DG_snJv5KzvCa)
+[![Open In Colab (GitHub Mirror)](https://img.shields.io/badge/Colab-GitHub%20Mirror-F9AB00?logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/Tedyhermawanto21/Paddy-Guard/blob/main/notebooks/PaddyGuard_AI_v2_MultiDomain_320px.ipynb)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 An end-to-end **Multi-Domain Computer Vision (`320×320`)** system for early detection of **10 rice crop conditions** (9 major diseases/pests + healthy), built with **Explainable AI (Grad-CAM)**, **Post-Hoc Probability Calibration (Temperature Scaling)**, a **Dual OOD Uncertainty Guard**, **ONNX Edge Optimization (FP32 & INT8)**, and an **interactive Gradio diagnostic assistant**.
@@ -165,7 +166,8 @@ Paddy-Guard/
 
 ### Quickstart
 1. **Reproduce Training & ONNX Export on Google Colab (Recommended — L4/T4 GPU):**
-   Click the **Open in Colab** badge at the top of this page to run `notebooks/PaddyGuard_AI_v2_MultiDomain_320px.ipynb`. Exported `.pt` and `.onnx` models are packaged into `/content/paddyguard_v2_portfolio_artifacts.zip`.
+   - Direct Google Colab Notebook: [PaddyGuard_AI_v2_MultiDomain_320px.ipynb](https://colab.research.google.com/drive/18yqQnZArqRLigp9Ch48DG_snJv5KzvCa)
+   - Public GitHub-to-Colab Mirror: [Open in Colab via GitHub](https://colab.research.google.com/github/Tedyhermawanto21/Paddy-Guard/blob/main/notebooks/PaddyGuard_AI_v2_MultiDomain_320px.ipynb) Exported `.pt` and `.onnx` models are packaged into `/content/paddyguard_v2_portfolio_artifacts.zip`.
 2. **Run the Standalone Gradio App Locally / on Hugging Face Spaces:**
    ```bash
    pip install -r requirements.txt
